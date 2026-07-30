@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "brand": "NATALIA MUNIVE",
+    "about": "About Me",
+    "projects": "Projects",
+    "skills": "Skills",
+    "education": "Academic Education",
+    "hobbies": "Hobbies",
+    "download_cv": "Download CV",
+    "lang_toggle": "🇲🇽 Cambiar a Español"
+  },
+  "hero": {
+    "title_badge": "Computer Systems Engineering Graduate | 100% Credits Completed",
+    "greeting": "Hi, my name is <strong>Natalia Munive</strong>.",
+    "bio_p1": "Computer Systems Engineering graduate from ESCOM - IPN with 100% of coursework completed. Professional focus on software engineering, specializing in frontend development (React), user interface design (UI/UX), and software quality assurance (QA Software Testing). Solid experience building responsive web applications, consuming REST APIs, designing relational database architectures, and cloud solutions.",
+    "name_block": "NATALIA MUNIVE",
+    "personal_info_title": "Professional & Personal Info",
+    "nombre_label": "Full Name",
+    "nombre_val": "Erika Natalia Munive Hernández",
+    "carrera_label": "Degree & Status",
+    "carrera_val": "Computer Systems Engineering (100% Graduate)",
+    "institucion_label": "Institution",
+    "institucion_val": "ESCOM — National Polytechnic Institute",
+    "cumple_label": "Birthday",
+    "cumple_val": "2003.08.14",
+    "residencia_label": "Location",
+    "residencia_val": "Mexico City, Mexico",
+    "idiomas_label": "Languages",
+    "idiomas_val": "Spanish (Native) | English B2",
+    "github_btn": "GitHub",
+    "linkedin_btn": "LinkedIn",
+    "cv_btn": "Download CV"
+  },
+  "projects": {
+    "title": "Project Experience",
+    "subtitle": "Practical demonstration of software engineering, distributed architectures, and quality testing.",
+    "github_repo": "View Code on GitHub",
+    "vescom": {
+      "title": "V-ESCOM — Web Facial Recognition System",
+      "desc": "Design and implementation of a web platform for real-time detection of unauthorized individuals in restricted areas. Python backend architecture integrating ArcFace AI model and vector search optimization using PostgreSQL with pgvector. Developed React monitoring dashboard, consumed REST APIs, and built automated alert module.",
+      "tech": ["Python", "React", "PostgreSQL (pgvector)", "ArcFace", "REST APIs", "Git"]
+    },
+    "banca": {
+      "title": "Distributed Online Banking Simulation System",
+      "desc": "Design and implementation of a distributed banking simulation system deployed on Google Cloud Platform. Engineered inter-module communication services, transaction simulation, and applied distributed systems architecture principles.",
+      "tech": ["Google Cloud Platform", "REST APIs", "Distributed Architecture", "Git"]
+    },
+    "peludo": {
+      "title": "Vuelve Peludo — Lost Pets Web App",
+      "desc": "Web application for reporting and searching lost pets in local communities. Built responsive user interfaces and relational database management with emphasis on user experience (UX) and modular organization.",
+      "tech": ["JavaScript", "HTML", "Apache", "CSS", "Git"]
+    },
+    "consultorio": {
+      "title": "Medical Office Management System",
+      "desc": "Web application built using Angular and JavaScript for appointment scheduling and medical records administration. UI design, REST API integration, and modular system structuring following software engineering principles.",
+      "tech": ["Angular", "JavaScript", "HTML", "CSS", "REST APIs", "SQL", "Git"]
+    }
+  },
+  "skills": {
+    "title": "Technical & Professional Skills",
+    "subtitle": "Core engineering proficiencies in frontend, software testing, databases, and tools.",
+    "frontend": "Frontend Development",
+    "frontend_items": ["React", "JavaScript", "HTML", "CSS", "Interface Design", "User Experience (UI/UX)"],
+    "software_eng": "Software Engineering & Networks",
+    "software_eng_items": ["Software Engineering", "Web Development", "REST API Integration", "Software Architecture", "Computer Networks", "TCP/IP Protocols"],
+    "qa": "Calidad de Software y Pruebas (QA)",
+    "qa_items": ["Software Quality", "Software Testing", "Functional Testing", "Test Cases", "Integration Testing"],
+    "database": "Databases & Cloud",
+    "database_items": ["PostgreSQL", "Google Cloud Platform", "Data Modeling", "Apache Spark", "MySQL", "Relational & NoSQL", "Power BI"],
+    "tools": "Tools",
+    "tools_items": ["Git", "Linux", "Microsoft Excel", "Version Control", "Development Environments"],
+    "soft": "Professional Competencies",
+    "soft_items": ["Self-taught", "Leadership", "Emotional Intelligence", "Working Under Pressure", "Problem Solving", "Teamwork", "Technical Communication"]
+  },
+  "education": {
+    "title": "Academic Education & Certifications",
+    "academic_title": "Academic Degrees",
+    "certs_title": "Professional Certifications",
+    "escom": {
+      "institution": "ESCOM — IPN",
+      "degree": "Computer Systems Engineering",
+      "period": "2021 — Present (100% Credits Completed)"
+    },
+    "cecyt": {
+      "institution": "CECyT 2 — IPN",
+      "degree": "Technician in Machines & Automated Systems",
+      "period": "2018 — 2021"
+    },
+    "redhat": {
+      "institution": "Red Hat",
+      "title": "Introduction to Red Hat OpenShift Applications (DO101 - RHA) Ver. 4.6",
+      "date": "Issued: Nov 2025"
+    },
+    "ciso": {
+      "institution": "United Latino Students Association",
+      "title": "Cybersecurity & AI for the CISO Third Generation",
+      "date": "Issued: Jun 2025",
+      "id": "Credential ID: 29888",
+      "aptitudes": "Skills: Cybersecurity & AI"
+    },
+    "alura": {
+      "institution": "Alura Latam / Oracle ONE",
+      "title": "Front-End Specialization Alura",
+      "date": "Issued: Jan 2024",
+      "status": "Completed",
+      "id": "ID: 85d64f8f-777e-4b6f-a908-2cab4303dc7b"
+    },
+    "oea": {
+      "institution": "Organization of American States (OAS / OEA)",
+      "title": "Building a Professional Career in Cybersecurity",
+      "date": "Issued: Aug 2023",
+      "aptitudes": "Skills: OWASP, Cybersecurity"
+    }
+  },
+  "hobbies": {
+    "title": "Hobbies & Interests",
+    "items": [
+      "3D Printing",
+      "Flag Football",
+      "Gymnastics",
+      "Gaming",
+      "Art",
+      "Neon Signs",
+      "Reading",
+      "Scrapbook Journal"
+    ]
+  },
+  "footer": {
+    "rights": "Designed & Built by Erika Natalia Munive Hernández",
+    "back_to_top": "Back to top"
+  }
+}

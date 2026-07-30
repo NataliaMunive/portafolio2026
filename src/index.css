@@ -1,0 +1,175 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --caqui-principal: #a39171;
+  --caqui-oscuro: #8a7b5d;
+  --texto-oscuro: #111111;
+  --fondo-blanco: #ffffff;
+  --fondo-botones: #fbfaf8;
+}
+
+.dark {
+  --caqui-principal: #c5b291;
+  --caqui-oscuro: #a89878;
+  --texto-oscuro: #f5f5f5;
+  --fondo-blanco: #141414;
+  --fondo-botones: #202020;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--fondo-blanco);
+    color: var(--texto-oscuro);
+    font-family: 'Times New Roman', Times, serif;
+    transition: background-color 0.5s ease, color 0.5s ease;
+  }
+}
+
+/* MARCO BLANCO FIJO (60px) */
+#marco-blanco {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  box-sizing: border-box;
+  border: 30px solid var(--fondo-blanco);
+  pointer-events: none;
+  z-index: 40;
+  transition: border-color 0.5s ease, border-width 0.5s ease;
+}
+
+@media (min-width: 768px) {
+  #marco-blanco {
+    border-width: 50px;
+  }
+}
+
+@media (min-width: 1024px) {
+  #marco-blanco {
+    border-width: 60px;
+  }
+}
+
+/* SVG DEL MANDALA */
+.mandala-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.mandala-path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.75;
+}
+
+/* RECTÁNGULO DEL NOMBRE */
+.name-block {
+  background-color: var(--fondo-blanco);
+  color: var(--caqui-principal);
+  padding: 16px 28px;
+  font-size: clamp(1.2rem, 2.5vw, 2.2rem);
+  font-weight: normal;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: 'Times New Roman', Times, serif;
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 1.2s ease-in-out, background-color 1s ease, color 1s ease;
+  border: 1px solid var(--caqui-principal);
+  max-width: 100%;
+  text-align: center;
+}
+
+.name-block.visible {
+  clip-path: inset(0 0 0 0);
+}
+
+.name-block.inverted {
+  background-color: var(--caqui-principal);
+  color: var(--fondo-blanco);
+}
+
+/* BOTONES DE ENLACE */
+.buttons-container {
+  background-color: var(--fondo-botones);
+  padding: 12px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+  border-radius: 8px;
+  border: 1px solid rgba(163, 145, 113, 0.25);
+  max-width: 100%;
+}
+
+.buttons-container a {
+  text-decoration: none;
+  color: #6e5f4d;
+  border: 1px solid #6e5f4d;
+  padding: 8px 18px;
+  font-family: monospace;
+  font-size: 0.95rem;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.dark .buttons-container a {
+  color: #c5b291;
+  border-color: #c5b291;
+}
+
+.buttons-container a:hover {
+  background-color: #6e5f4d;
+  color: #ffffff;
+}
+
+.dark .buttons-container a:hover {
+  background-color: #c5b291;
+  color: #121212;
+}
+
+/* FADE IN TARGETS */
+.fade-target {
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+}
+
+.fade-in {
+  opacity: 1 !important;
+}
+
+/* High Contrast Dark Mode Adjustments */
+.dark .fade-target {
+  color: #f5f5f5;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--fondo-blanco);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--caqui-principal);
+  border-radius: 9999px;
+}

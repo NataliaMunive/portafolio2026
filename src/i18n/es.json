@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "brand": "NATALIA MUNIVE",
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "skills": "Habilidades",
+    "education": "Formación Académica",
+    "hobbies": "Hobbies",
+    "download_cv": "Descargar CV",
+    "lang_toggle": "🇺🇸 Switch to English"
+  },
+  "hero": {
+    "title_badge": "ESCOM IPN • Pasante 100%",
+    "greeting": "Hola, me llamo <strong>Natalia</strong>.",
+    "bio_p1": "Pasante de Ingeniería en Sistemas Computacionales en ESCOM - IPN con 100% de créditos concluidos. Enfoque profesional en desarrollo de software, especializándome en desarrollo frontend (React), diseño de interfaces (UI/UX) y calidad de software (QA Software Testing). Experiencia sólida en construcción de aplicaciones web responsivas, integración de APIs REST, arquitectura de bases de datos relacionales y soluciones cloud.",
+    "name_block": "NATALIA MUNIVE",
+    "personal_info_title": "Información Profesional & Personal",
+    "nombre_label": "Nombre Completo",
+    "nombre_val": "Erika Natalia Munive Hernández",
+    "carrera_label": "Carrera & Grado",
+    "carrera_val": "Ing. en Sistemas Computacionales (100% Pasante)",
+    "residencia_label": "Ubicación",
+    "residencia_val": "Ciudad de México, México",
+    "idiomas_label": "Idiomas",
+    "idiomas_val": "Español (Nativo) | Inglés B2",
+    "github_btn": "GitHub",
+    "linkedin_btn": "LinkedIn",
+    "cv_btn": "Descargar CV"
+  },
+  "projects": {
+    "title": "Experiencia en Proyectos",
+    "subtitle": "Demostración de capacidades en desarrollo web, arquitecturas distribuidas y calidad de software.",
+    "github_repo": "Repositorio GitHub",
+    "vescom": {
+      "title": "V-ESCOM — Sistema Web de Reconocimiento Facial",
+      "desc": "Diseño e implementación de una plataforma web para la detección en tiempo real de personas no autorizadas en espacios restringidos. Desarrollo de arquitectura backend en Python para la integración del modelo de IA ArcFace y optimización de búsquedas vectoriales utilizando PostgreSQL con pgvector. Implementación del panel de monitoreo e interfaz en React, consumo de APIs REST y desarrollo del módulo de procesamiento de alertas automatizadas.",
+      "tech": ["Python", "React", "PostgreSQL (pgvector)", "ArcFace", "APIs REST", "Git"]
+    },
+    "banca": {
+      "title": "Sistema Distribuido de Simulación de Banca en Línea",
+      "desc": "Diseño e implementación de un sistema distribuido para la simulación de operaciones bancarias, desplegado en Google Cloud Platform. Desarrollo de servicios para la comunicación entre módulos, simulación de transacciones en tiempo real y aplicación de principios de arquitectura distribuida.",
+      "tech": ["Google Cloud Platform", "APIs REST", "Arquitectura Distribuida", "Git"]
+    },
+    "peludo": {
+      "title": "Vuelve Peludo — Aplicación para Mascotas Perdidas",
+      "desc": "Desarrollo de aplicación web orientada a la publicación y búsqueda comunitaria de mascotas perdidas. Implementación de interfaces de usuario responsivas y manejo de información mediante base de datos relacional. Enfoque en experiencia de usuario (UX) y organización modular.",
+      "tech": ["JavaScript", "HTML", "Apache", "CSS", "Git"]
+    },
+    "consultorio": {
+      "title": "Sistema Web para Gestión de Consultorio",
+      "desc": "Desarrollo de aplicación web utilizando Angular y JavaScript para la gestión de citas y administración de información médica. Diseño de interfaces, integración de APIs REST y estructuración del sistema siguiendo principios de ingeniería de software.",
+      "tech": ["Angular", "JavaScript", "HTML", "CSS", "APIs REST", "SQL", "Git"]
+    }
+  },
+  "skills": {
+    "title": "Habilidades Técnicas & Profesionales",
+    "subtitle": "Dominio tecnológico en desarrollo, pruebas de software, bases de datos y herramientas.",
+    "frontend": "Desarrollo Frontend",
+    "frontend_items": ["React", "JavaScript", "HTML", "CSS", "Diseño de Interfaces", "Experiencia de Usuario (UI/UX)"],
+    "software_eng": "Ingeniería de Software y Redes",
+    "software_eng_items": ["Ingeniería de Software", "Desarrollo Web", "Integración de APIs REST", "Arquitectura de Software", "Redes de Computadoras", "Protocolos TCP/IP"],
+    "qa": "Calidad de Software y Pruebas (QA)",
+    "qa_items": ["Calidad de Software", "Pruebas de Software (Software Testing)", "Pruebas Funcionales", "Casos de Prueba", "Pruebas de Integración"],
+    "database": "Bases de Datos y Cloud",
+    "database_items": ["PostgreSQL", "Google Cloud Platform", "Modelado de Datos", "Apache Spark", "MySQL", "Bases de Datos No Relacionales y Relacionales", "Power BI"],
+    "tools": "Herramientas",
+    "tools_items": ["Git", "Linux", "Microsoft Excel", "Control de Versiones", "Entornos de Desarrollo"],
+    "soft": "Competencias Profesionales",
+    "soft_items": ["Autodidacta", "Liderazgo", "Inteligencia Emocional", "Trabajo Bajo Presión", "Resolución de Problemas", "Trabajo en Equipo", "Comunicación Técnica"]
+  },
+  "education": {
+    "title": "Formación Académica & Certificaciones",
+    "academic_title": "Grados Académicos",
+    "certs_title": "Certificaciones Profesionales",
+    "escom": {
+      "institution": "ESCOM — IPN",
+      "degree": "Ingeniería en Sistemas Computacionales",
+      "period": "2021 — actualidad (100% Créditos - Pasante)"
+    },
+    "cecyt": {
+      "institution": "CECyT 2 — IPN",
+      "degree": "Técnico en máquinas con Sistemas Automatizados",
+      "period": "2018 — 2021"
+    },
+    "redhat": {
+      "institution": "Red Hat",
+      "title": "Introduction to Red Hat OpenShift Applications (DO101 - RHA) Ver. 4.6",
+      "date": "Expedición: nov. 2025"
+    },
+    "ciso": {
+      "institution": "United Latino Students Association",
+      "title": "Cybersecurity & AI for the CISO Third Generation",
+      "date": "Expedición: jun. 2025",
+      "id": "ID de la credencial: 29888",
+      "aptitudes": "Aptitudes: Ciberseguridad & IA"
+    },
+    "alura": {
+      "institution": "Alura Latam / Oracle ONE",
+      "title": "Especialización Front-End Alura",
+      "date": "Expedición: ene. 2024",
+      "status": "Concluido",
+      "id": "ID: 85d64f8f-777e-4b6f-a908-2cab4303dc7b"
+    },
+    "oea": {
+      "institution": "Organización de los Estados Americanos (OEA)",
+      "title": "Creando una Trayectoria Profesional en Ciberseguridad",
+      "date": "Expedición: ago. 2023",
+      "aptitudes": "Aptitudes: OWASP, Ciberseguridad"
+    }
+  },
+  "hobbies": {
+    "title": "Hobbies & Intereses",
+    "items": [
+      "Impresión 3D",
+      "Tocho Bandera",
+      "Gimnasia",
+      "Videojuegos",
+      "Arte",
+      "Letreros Neón",
+      "Leer",
+      "Scrapbook Journal"
+    ]
+  },
+  "footer": {
+    "rights": "Diseñado por Nat • Erika Natalia Munive Hernández",
+    "back_to_top": "Volver arriba"
+  }
+}
